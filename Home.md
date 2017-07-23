@@ -1,6 +1,6 @@
 # Intro
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; WolfeStyle is a matplotlib python style sheet designed to portray more modern plot visuals from other softwares like Mathematica. I have often found the default matplotlib style ('Classic') to be ugly and unappealing. Certainly not print or publish worthy and none of the other included stylesheets really met my needs. Hence, the Wolfe stylesheet. This stylesheet is based upon the included stylesheet 'bmh', by [Cameron Davidson-Pilon](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/). 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; WolfeStyle is a matplotlib python style sheet designed to portray more modern plot visuals from other software like Mathematica. I'm personally not overly fond of the default stylesheet and none of the other included stylesheets really met my needs. Hence, the Wolfe stylesheet. This stylesheet is based upon the included stylesheet 'bmh', by [Cameron Davidson-Pilon](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/). 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This stylesheet renders a 10" x 8" image. Larger than what is normally required but easy to shrink as necessary, rather than trying to increase the figure size using code.
 
