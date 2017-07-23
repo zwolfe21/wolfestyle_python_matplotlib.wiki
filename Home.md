@@ -2,6 +2,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; WolfeStyle is a matplotlib python style sheet designed to portray more modern plot visuals from other softwares like Mathematica. I have often found the default matplotlib style ('Classic') to be ugly and unappealing. Certainly not print or publish worthy and none of the other included stylesheets really met my needs. Hence, the Wolfe stylesheet.
 
+# A dependency
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; One dependency does exist. The style requires the font 'Comfortaa', A beautiful, free font from ajohan (aajohan@gmail.com). Most Linux distributions include this font by default, but just in case I have also uploaded the font to this repo. Download it and install as per your OS' requirements. 
+
 # Importing in Python
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Pulled directly from matplotlib.org
