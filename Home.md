@@ -1,3 +1,19 @@
 # Intro
 
-WolfeStyle is a matplotlib python style sheet designed to portray more modern plot visuals from other softwares like Mathematica. I have often found the default matplotlib style ('Classic') to be ugly and unappealing. Certainly not print or publish worthy and none of the other included stylesheets really met my needs. Hence, the Wolfe stylesheet.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; WolfeStyle is a matplotlib python style sheet designed to portray more modern plot visuals from other softwares like Mathematica. I have often found the default matplotlib style ('Classic') to be ugly and unappealing. Certainly not print or publish worthy and none of the other included stylesheets really met my needs. Hence, the Wolfe stylesheet.
+
+# Importing in Python
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Pulled directly from matplotlib.org
+> You can create custom styles and use them by calling style.use with the path or URL to the style sheet. Alternatively, if you add your <style-name>.mplstyle file to ~/.matplotlib/stylelib (you may need to create this directory), you can reuse your custom style sheet with a call to style.use(<style-name>). Note that a custom style sheet in ~/.matplotlib/stylelib will override a style sheet defined by matplotlib if the styles have the same name.
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Note that I have not been able to make the above work if the Python libraries are running through Conda notebooks (IE: when matplotlib is called from ~/anaconda3/pkgs/). In that case, just place wolfe.mplstyle in the same folder as the other .mplstyle files or use the entire path to the file when calling stlyle.use:
+
+`plt.style.use('~/home/[user]/[path to file]/wolfe.mplstyle')`
+
+# Wolfe vs Classic vs Seaborn - Default Sizes and Options:
+
+![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/ClassicStyle.png)
+![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/SeabornStyle.png)
+![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/WolfeStyle.png)
