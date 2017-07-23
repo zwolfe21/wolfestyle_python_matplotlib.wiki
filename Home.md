@@ -17,7 +17,7 @@
 `plt.style.use('~/home/[user]/[path to file]/wolfe.mplstyle')`
 
 # Classic vs Seaborn vs Wolfe
-# Examples - Default Sizes and Options:
+## Examples - Default Sizes and Options:
 
 ![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/ClassicStyle.png)
 ![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/SeabornStyle.png)
