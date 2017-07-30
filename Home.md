@@ -20,8 +20,9 @@ This is a work in progress
 
 `plt.style.use('~/home/[user]/[path to file]/wolfe.mplstyle')`
 
-# Classic vs Seaborn vs Wolfe
-## Examples - Default Sizes and Options:
+# Examples with Default Sizes and Options
+Note: these images can be pulled from this repo to view sizes natively. 
+
 |BMH|Default|
 |:---:|:---:|
 |![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/BMHStyle.png)|![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/ClassicStyle.png)
