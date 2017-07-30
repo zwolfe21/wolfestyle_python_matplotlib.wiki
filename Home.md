@@ -22,7 +22,10 @@ This is a work in progress
 
 # Classic vs Seaborn vs Wolfe
 ## Examples - Default Sizes and Options:
+|BMH|Default|
+|:---:|:---:|
+|![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/BMHStyle.png)|![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/ClassicStyle.png)
 
-![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/ClassicStyle.png)
-![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/SeabornStyle.png)
-![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/WolfeStyle.png)
+|Seaborn|Wolfe|
+|:---:|:---:|
+|![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/SeabornStyle.png)|![](https://github.com/zwolfe21/wolfestyle_python_matplotlib/blob/master/images/WolfeStyle.png)|
