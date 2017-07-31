@@ -2,7 +2,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; WolfeStyle is a matplotlib python style sheet designed to portray more modern plot visuals from other software like Mathematica. I'm personally not overly fond of the default stylesheet and none of the other included stylesheets really met my needs. Hence, the Wolfe stylesheet. This stylesheet is based upon the included stylesheet 'bmh', by [Cameron Davidson-Pilon](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/). 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The standard style sheet renders a 681 x 545 px image that is well suited for web and other electronic presentation media. The high res version is used to save the figures as a file and is intended to strictly be used for print media.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The standard style sheet renders a 681 x 545 px image that is well suited for web and other electronic presentation media. The high res version renders a 2549 × 2044 px image and is used to save the figures as a file and is intended to strictly be used for print media.
 
 This is a work in progress
 
